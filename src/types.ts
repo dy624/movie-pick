@@ -31,7 +31,7 @@ export type Movie = {
   agerating: AgeRating;
   showstatus: ShowStatus;
   castmember: CastMember[];
-  runtime: string;
+  runtime: number | null;
   synopsis: string;
 };
 
@@ -39,6 +39,6 @@ export type Review = {
   id: number;
   movieid: number;
   reviews: string;
-  recommendation: "추천" | "보통" | "비추천";
-  rating: number;
+  recommendation: "추천" | "보통" | "비추천" | "기대";
+  rating: number | null;
 };

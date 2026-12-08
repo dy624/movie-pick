@@ -40,6 +40,17 @@
 //     runtime: "01:45",
 //     synopsis: "c",
 //   },
+//    {
+//     id: 4,
+//     name: "영화제목",
+//     image: "c",
+//     genre: "Action",
+//     agerating: "18",
+//     showstatus: "Ended",
+//     castmember: [],
+//     runtime: "01:45",
+//     synopsis: "c",
+//   },
 // ];
 
 // 여기까지는 직접 작성한것
@@ -66,7 +77,7 @@ export const movies: Movie[] = [
       },
       { id: 4, name: "이칸트", age: 32, role: "형사", image: "lee.jpg" },
     ],
-    runtime: "01:50",
+    runtime: 95,
     synopsis:
       "서울을 위협하는 범죄 조직을 막기 위해 특수요원들이 마지막 작전에 나선다.",
   },
@@ -78,7 +89,7 @@ export const movies: Movie[] = [
     agerating: "12",
     showstatus: "ComingSoon",
     castmember: [],
-    runtime: "미정",
+    runtime: null,
     synopsis: "멀티버스의 위기에 맞서 영웅들이 펼치는 새로운 이야기.",
   },
   {
@@ -118,8 +129,43 @@ export const movies: Movie[] = [
         image: "professor.jpg",
       },
     ],
-    runtime: "02:49",
+    runtime: 169,
     synopsis:
       "인류의 생존을 위해 새로운 행성을 찾아 우주로 떠나는 탐험가들의 이야기.",
+  },
+  {
+    id: 4,
+    name: "다크 나이트",
+    image: "darkknight.jpg",
+    genre: "Action",
+    agerating: "15",
+    showstatus: "Ended",
+    castmember: [
+      {
+        id: 1,
+        name: "크리스찬 베일",
+        age: 34,
+        role: "배트맨",
+        image: "batman.jpg",
+      },
+      { id: 2, name: "히스 레저", age: 28, role: "조커", image: "joker.jpg" },
+      {
+        id: 3,
+        name: "아론 에크하트",
+        age: 40,
+        role: "하비 덴트",
+        image: "harvey.jpg",
+      },
+      {
+        id: 4,
+        name: "게리 올드만",
+        age: 50,
+        role: "고든",
+        image: "gordon.jpg",
+      },
+    ],
+    runtime: 152,
+    synopsis:
+      "고담시를 혼란에 빠뜨리는 조커에 맞서 배트맨이 도시를 지키기 위해 싸우는 이야기.",
   },
 ];

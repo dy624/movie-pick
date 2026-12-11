@@ -25,7 +25,9 @@ export type CastMember = {
 
 export type Movie = {
   id: number;
+  releaseYear: number;
   name: string;
+  director: string;
   image: string;
   genre: Genre;
   agerating: AgeRating;
